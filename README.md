@@ -7,8 +7,8 @@ BMC 韌體工程師，現任 Supermicro BMC Firmware Engineer。
 ## 工作經歷
 
 - **BMC Firmware Engineer｜Supermicro（2026.03–至今）**：
-  維護 Gen12–Gen15 平台之 Legacy BMC 與 OpenBMC，9 個月內合併 78 筆 MR 並同步至多平台分支。
-  聚焦 DMTF Redfish 標準介面開發，涵蓋 Sensors、Power、Network 與 GPU 管理功能：
+  維護 Gen12–Gen15 平台之 Legacy BMC 與 OpenBMC 開發
+  聚焦 DMTF Redfish 標準介面開發，涵蓋 Sensors、Power、Network 與 GPU 管理功能
   完成 Redfish 2025.4 schema 升級與版本對齊；實作 Absolute / Idle session timeout 分離並修正非法 timestamp 導致的 service crash；強化 BIOS 檔案上傳檢查、參與 Anti-rollback ID 設計、實作換憑證不斷線並修補憑證 modulus 驗證繞過；修正 NetworkProtocol port 行為、DST/AutoDST 時間 offset 與 GPU 溫度門檻及 ThermalSubsystem PATCH 權限檢查。
   `OpenBMC` `Legacy BMC` `Redfish` `Linux` `Embedded`
 
@@ -17,7 +17,7 @@ BMC 韌體工程師，現任 Supermicro BMC Firmware Engineer。
 
 ## 專案與研究
 
-- **[stock](https://github.com/AshChang0221/stock)**：
+- **[stock]**：
   使用永豐金證券 Shioaji Python API 進行帳戶登入與交易功能測試，涵蓋期貨報價、K 線擷取與下單工具。
   `Python` `Shioaji`
 
@@ -29,12 +29,5 @@ BMC 韌體工程師，現任 Supermicro BMC Firmware Engineer。
   以 Mininet 建置 SD-WAN 拓撲，透過 Ryu 實作流量調度，作為邊緣運算資源配置的驗證平台。發表於 2022 ICTC、2022 TANET。
   `SDN` `SD-WAN` `Mininet` `Ryu`
 
-## 開發方式
-
-將 AI 開發工具整合進韌體開發流程，協助程式設計、問題分析與除錯，加速 Build、Code、Upload、Debug 的開發迴圈。
-持續探索生成式 AI 與自動化工作流程在工程領域的應用，減少重複性任務，將精力集中在系統設計、架構思考與高價值問題的解決。
-
 ## 其他
-
-- 碩士期間以聽眾身分參與 IETF 113、IETF 114 國際會議。
 - Email：a725825822@gmail.com
