@@ -17,9 +17,9 @@ BMC 韌體工程師，現任 Supermicro BMC Firmware Engineer。
 
 ## 專案與研究
 
-- **[Valorant-Tracker](https://github.com/AshChang0221/Valorant-Tracker)**：
-  Discord Bot，追蹤 Valorant 帳號對戰紀錄，產生比賽計分板圖卡與賽前預測（fork 自 [Ian-I-Chien/Valorant-Tracker](https://github.com/Ian-I-Chien/Valorant-Tracker)）。
-  `Python` `SQLite` `Discord.py`
+- **[stock](https://github.com/AshChang0221/stock)**：
+  使用永豐金證券 Shioaji Python API 進行帳戶登入與交易功能測試，涵蓋期貨報價、K 線擷取與下單工具。
+  `Python` `Shioaji`
 
 - **碩士論文｜PSO-XGB 網路流量分類**：
   以粒子群最佳化（PSO）調整 XGBoost 超參數並進行特徵選擇，於 CIC-Darknet2020 資料集驗證。相較手動調參之 XGBoost，準確率提升 5.2% / 6.78%，預測時間縮短 23.52% / 9.27%。
