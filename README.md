@@ -1,11 +1,11 @@
 # Hi, I'm AshChang 👋
 
-GitHub: [@a7258258](https://github.com/a7258258)
+GitHub: [@AshChang0221](https://github.com/AshChang0221)
 
 ## 關於我
 
 - 正在學習與開發 Discord Bot 與資料分析相關的專案
-- 目前的主要專案：[Valorant-Tracker](https://github.com/a7258258/Valorant-Tracker)（我的 fork，原始專案為 [Ian-I-Chien/Valorant-Tracker](https://github.com/Ian-I-Chien/Valorant-Tracker)）
+- 目前的主要專案：[Valorant-Tracker](https://github.com/AshChang0221/Valorant-Tracker)（我的 fork，原始專案為 [Ian-I-Chien/Valorant-Tracker](https://github.com/Ian-I-Chien/Valorant-Tracker)）
 
 ## 專案
 
